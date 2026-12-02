@@ -13,11 +13,8 @@ namespace Robust.Shared.Network.Messages
         public override void ReadFromBuffer(NetIncomingMessage buffer, IRobustSerializer serializer)
         {
             var count = buffer.ReadInt32();
-
-            // count * sizeof(ResPath)
-            buffer.AssertAtLeastSize(count * NetMessageExt.MinSizeOfResPath);
-
             Paths = new ResPath[count];
+
             for (var i = 0; i < count; i++)
             {
                 Paths[i] = new ResPath(buffer.ReadString());
