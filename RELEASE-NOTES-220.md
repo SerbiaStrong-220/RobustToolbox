@@ -6,7 +6,7 @@ Changes to RobustToolbox made by the SS220 team.
 
 ## c1.2.0
 
-Available upstream versions: v277.2.6
+Available upstream versions: v277.0.0
 
 ### New features
 
@@ -16,7 +16,6 @@ Available upstream versions: v277.2.6
 ### Fixes
 
 * Removed modification of extended handshake due to instability behavior
-* Updated to upstream `v277.2.6` to address the [Toolshed security issue](https://forum.spacestation14.com/t/security-notice-for-robusttoolbox/29713).
 
 ## c1.1.0-rc1
 
